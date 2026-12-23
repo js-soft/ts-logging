@@ -16,15 +16,15 @@
         "test": "npm run test --workspaces --if-present"
     },
     "devDependencies": {
-        "@js-soft/eslint-config-ts": "2.0.20",
+        "@js-soft/eslint-config-ts": "2.0.21",
         "@js-soft/license-check": "1.0.18",
         "@types/jest": "30.0.0",
         "@types/node": "26.6.12",
         "dependency-cruiser": "18.9.1",
-        "enhanced-publish": "1.1.25",
+        "enhanced-publish": "1.1.26",
         "eslint": "10.17.0",
         "jest": "30.5.2",
-        "prettier": "3.10.2",
+        "prettier": "3.10.3",
         "ts-jest": "29.4.15",
         "typescript": "6.0.3"
     }
